@@ -10,7 +10,15 @@ public class CustomTesting {
 		  }else {
 			  System.out.println("module not working");
 		  }
-	  
+	  result=c.div(2,2);
 
+		  //custom testing 2
+		  if(result==1) {
+			  System.out.println("module working");
+		  }		  
+		  else {
+			  System.out.println("module not working");
+		  }
+		  
 }
 }
